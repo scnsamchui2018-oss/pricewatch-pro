@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PriceWatch Pro — Automated Price & Stock Alert Bot</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2a;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --border: #23304a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 880px; margin: 0 auto; }
+    header { text-align: center; padding: 3rem 0 2.5rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
+    .subtitle { color: var(--muted); font-size: 1.15rem; max-width: 620px; margin: 0 auto; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin: 2.5rem 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .price-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price-card.featured { border-color: var(--accent); }
+    .price { font-size: 2.25rem; font-weight: 700; margin: 0.75rem 0; }
+    .price span { font-size: 1rem; color: var(--muted); font-weight: 400; }
+    ul { list-style: none; margin: 1rem 0 1.75rem; }
+    ul li { padding: 0.35rem 0; color: var(--muted); }
+    ul li::before { content: "✓ "; color: #34d399; font-weight: 700; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.85rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 3.5rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Zero-Bloat Python Automation</div>
+      <h1>Monitor Any Product Price or Stock Change in Real Time</h1>
+      <p class="subtitle">
+        Skip expensive SaaS subscriptions. Run a lightweight Python monitor with SQLite history and instant Telegram alerts on your own machine or a $5 VPS.
+      </p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Instant Telegram Alerts</h3>
+        <p>Get notified the second a price drops below your target threshold or an item comes back in stock.</p>
+      </div>
+      <div class="card">
+        <h3>Zero External Bloat</h3>
+        <p>Built on clean Python standard library + SQLite deduplication so you never get spammed with duplicate alerts.</p>
+      </div>
+      <div class="card">
+        <h3>Own Your Data</h3>
+        <p>Full source code included. Customize regex/CSS selectors, add unlimited URLs, and deploy anywhere.</p>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <div class="price-card">
+        <div>
+          <h3>Self-Hosted Pro Kit</h3>
+          <div class="price">$19 <span>one-time</span></div>
+          <ul>
+            <li>Full Python monitor + Telegram bot source</li>
+            <li>Multi-target SQLite price history</li>
+            <li>Cron &amp; Docker setup guide</li>
+            <li>Lifetime updates</li>
+          </ul>
+        </div>
+        <!-- Replace href with your Lemon Squeezy or Stripe Payment Link -->
+        <a class="btn" href="#checkout-pro-kit">Get Pro Kit — $19</a>
+      </div>
+
+      <div class="price-card featured">
+        <div>
+          <h3>Hosted Monitor</h3>
+          <div class="price">$9 <span>/ month</span></div>
+          <ul>
+            <li>We host &amp; run it 24/7 for you</li>
+            <li>Up to 10 tracked URLs</li>
+            <li>5-minute check intervals</li>
+            <li>Direct Telegram alert delivery</li>
+          </ul>
+        </div>
+        <!-- Replace href with your Lemon Squeezy or Stripe Subscription Link -->
+        <a class="btn" href="#checkout-hosted">Start Hosted — $9/mo</a>
+      </div>
+    </section>
+
+    <footer>
+      Questions or custom automation needs? Contact: <a href="mailto:scnsamchui2018@gmail.com" style="color: #60a5fa;">scnsamchui2018@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
