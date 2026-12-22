@@ -82,11 +82,27 @@
       font-weight: 600;
     }
     .btn:hover { background: var(--accent-hover); }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    nav a:hover, nav a.active { color: var(--text); }
     footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 3.5rem; }
   </style>
 </head>
 <body>
   <div class="container">
+    <nav>
+      <a class="active" href="./index.html">Restock Alerts</a>
+      <a href="./store-watch/index.html">Competitor Watch</a>
+      <a href="./invoice-csv/index.html">Free Invoice-to-CSV</a>
+    </nav>
     <header>
       <div class="badge">24/7 Restock &amp; Price Drop Alerts</div>
       <h1>Never Miss a Restock or Price Drop Again</h1>
