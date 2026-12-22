@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PriceWatch Pro — Competitor Watch for Shopify, Etsy &amp; Online Stores</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2a;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --border: #23304a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 1.5rem 1rem 2.5rem;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    .topnav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.85rem 1.25rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .nav-links a:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .nav-links a.active {
+      color: #fff;
+      background: rgba(59, 130, 246, 0.2);
+      border: 1px solid rgba(59, 130, 246, 0.4);
+    }
+    header { text-align: center; padding: 3rem 0 2.25rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2.45rem; line-height: 1.2; margin-bottom: 1rem; }
+    .subtitle { color: var(--muted); font-size: 1.12rem; max-width: 650px; margin: 0 auto; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin: 2.25rem 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.08rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .price-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price-card.featured { border-color: var(--accent); }
+    .plan-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #60a5fa;
+      margin-bottom: 0.4rem;
+    }
+    .price { font-size: 2.25rem; font-weight: 700; margin: 0.75rem 0; }
+    .price span { font-size: 1rem; color: var(--muted); font-weight: 400; }
+    ul { list-style: none; margin: 1rem 0 1.75rem; }
+    ul li { padding: 0.35rem 0; color: var(--muted); }
+    ul li::before { content: "✓ "; color: #34d399; font-weight: 700; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.85rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 3.5rem;
+    }
+    footer a { color: #60a5fa; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.95rem; }
+      .topnav { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topnav" aria-label="Main navigation">
+      <a class="brand" href="../index.html">PriceWatch<span>Pro</span></a>
+      <div class="nav-links">
+        <a href="../index.html">Home / Restock Alerts</a>
+        <a class="active" href="./index.html" aria-current="page">Competitor Watch</a>
+        <a href="../invoice-csv/index.html">Free Invoice-to-CSV</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="badge">Built for Shopify, Etsy &amp; Independent Online Stores</div>
+      <h1>Know the Second Your Competitors Change Prices or Sell Out</h1>
+      <p class="subtitle">
+        Stop refreshing rival product pages by hand. Send us the competitor listings you want to watch, and get notified right away whenever they raise prices, run a discount, or run out of stock.
+      </p>
+    </header>
+
+    <section class="grid" aria-label="Key benefits">
+      <div class="card">
+        <h3>Track Competitor Pages 24/7</h3>
+        <p>Keep tabs on key Shopify, Etsy, and standalone store listings day and night so you never get caught off guard by a sudden price cut.</p>
+      </div>
+      <div class="card">
+        <h3>Spot Stockouts &amp; Capture Demand</h3>
+        <p>Find out the moment a rival's best-seller sells out so you can boost ads, adjust pricing, and win their waiting shoppers.</p>
+      </div>
+      <div class="card">
+        <h3>Instant Telegram &amp; Email Alerts</h3>
+        <p>Receive clear, real-time notifications on Telegram or in your inbox only when a price or stock status actually changes—no noisy spreadsheets.</p>
+      </div>
+      <div class="card">
+        <h3>Zero Browser Extensions or Setup</h3>
+        <p>Nothing to install in your browser and no complicated dashboards to learn. Share your product links once and let the monitor do the rest.</p>
+      </div>
+    </section>
+
+    <section class="pricing" aria-label="Pricing plans">
+      <div class="price-card">
+        <div>
+          <span class="plan-tag">Run It Yourself</span>
+          <h3>Self-Hosted Kit</h3>
+          <div class="price">$19 <span>one-time</span></div>
+          <ul>
+            <li>Complete monitor &amp; alert bot code you own</li>
+            <li>Track competitor prices and stock history</li>
+            <li>Step-by-step setup guide included</li>
+            <li>No recurring monthly fees</li>
+          </ul>
+        </div>
+        <a class="btn" href="https://buy.stripe.com/eVqeV68RZcNG7Nfgas7Vm01" target="_blank" rel="noopener noreferrer">Get Self-Hosted Kit — $19</a>
+      </div>
+
+      <div class="price-card featured">
+        <div>
+          <span class="plan-tag">Done For You</span>
+          <h3>Managed Competitor Watch</h3>
+          <div class="price">$9 <span>/ month</span></div>
+          <ul>
+            <li>We host &amp; run your monitor 24/7</li>
+            <li>Track up to 10 competitor product URLs</li>
+            <li>Checks every 5 minutes around the clock</li>
+            <li>Instant Telegram &amp; email alert delivery</li>
+          </ul>
+        </div>
+        <a class="btn" href="https://buy.stripe.com/00w3co5FNeVO5F79M47Vm00" target="_blank" rel="noopener noreferrer">Start Managed Watch — $9/mo</a>
+      </div>
+    </section>
+
+    <footer>
+      Questions or want us to watch more than 10 competitor pages? Contact:
+      <a href="mailto:pricewatchpro.help@gmail.com">pricewatchpro.help@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
